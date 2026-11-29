@@ -28,7 +28,7 @@ python faceclustering.py --dataset Dataset --clusters 3 --csv results/clusters.c
 
 Additional options: `--width`, `--height`, `--seed`, `--fuzziness`, `--tolerance`, `--max-iterations`, `--max-preview`, `--save`, `--csv`, `--no-show`. Use `python faceclustering.py --help` for help.
 
-The CSV includes each filename, winning cluster, winning membership score and membership to every cluster. Cluster numbers start at 1. A large image collection only displays up to 60 montage thumbnails by default; CSV still includes every image.
+The montage separates images into a panel for each cluster, with member counts, filenames, and membership scores. The CSV includes each filename, winning cluster, winning membership score and membership to every cluster; rows are grouped by cluster and sorted by filename. Cluster numbers start at 1. A large image collection only displays up to 60 montage thumbnails by default; the console and CSV still include every image.
 
 ## Tests
 
